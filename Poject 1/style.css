@@ -1,0 +1,90 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f1;
+    color: #2c3e2b;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+}
+
+.quiz-container {
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+header h1 {
+    color: #385e38;
+    margin-top: 0;
+}
+
+.progresso {
+    font-weight: bold;
+    color: #668c66;
+    margin-bottom: 20px;
+}
+
+.alternativas-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+button {
+    background-color: #e2ebe2;
+    color: #2c3e2b;
+    border: 2px solid #cbdccb;
+    padding: 14px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: left;
+}
+
+button:hover {
+    background-color: #c3dec3;
+    border-color: #8cb88c;
+}
+
+/* Estilo do botão de avançar */
+#btn-proxima {
+    background-color: #385e38;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    float: right;
+    margin-top: 15px;
+}
+
+#btn-proxima:hover {
+    background-color: #274227;
+}
+
+/* Área de feedback e curiosidades */
+.feedback {
+    background-color: #f9fbf9;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 20px;
+    border-left: 6px solid #385e38;
+}
+
+.curiosidade {
+    font-style: italic;
+    color: #555;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.escondido {
+    display: none;
+}
