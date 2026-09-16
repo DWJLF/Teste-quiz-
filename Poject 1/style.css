@@ -55,8 +55,9 @@ button:hover {
     border-color: #8cb88c;
 }
 
-/* Estilo do botão de avançar */
-#btn-proxima {
+/* Estilo do botão de avançar / reiniciar */
+#btn-proxima,
+#btn-reiniciar {
     background-color: #385e38;
     color: white;
     font-weight: bold;
@@ -65,7 +66,8 @@ button:hover {
     margin-top: 15px;
 }
 
-#btn-proxima:hover {
+#btn-proxima:hover,
+#btn-reiniciar:hover {
     background-color: #274227;
 }
 
@@ -87,4 +89,21 @@ button:hover {
 
 .escondido {
     display: none;
+}
+
+.link-instagram {
+    color: #385e38;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.link-instagram:hover,
+.link-instagram:focus-visible {
+    text-decoration: underline;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #385e38;
+    outline-offset: 2px;
 }

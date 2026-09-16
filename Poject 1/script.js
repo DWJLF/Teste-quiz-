@@ -62,10 +62,15 @@ function mostrarPergunta() {
 
     perguntaAtual.alternativas.forEach((alternativa, index) => {
         let botao = document.createElement("button");
+        botao.type = "button";
         botao.innerText = alternativa;
         botao.onclick = () => verificarResposta(index);
         containerBotoes.appendChild(botao);
     });
+
+    // Move o foco para a primeira alternativa, ajudando quem navega por teclado/leitor de tela
+    let primeiroBotao = containerBotoes.querySelector("button");
+    if (primeiroBotao) primeiroBotao.focus();
 }
 
 function verificarResposta(indiceSelecionado) {
@@ -106,7 +111,7 @@ function mostrarResultadoFinal() {
             <h2>Quiz Concluído! 🧉</h2>
             <p>Você acertou <strong>${pontuacao}</strong> de <strong>${bancoPerguntas.length}</strong> perguntas.</p>
             <p>${pontuacao >= 4 ? "Você é um verdadeiro mestre do mate!" : "Bom trabalho! Que tal tomar um chimarrão e ler mais sobre essa história?"}</p>
-            <button id="btn-proxima" onclick="location.reload()" style="float:none; margin: 20px auto; display:block;">Jogar Novamente</button>
+            <button id="btn-reiniciar" type="button" onclick="location.reload()" style="float:none; margin: 20px auto; display:block;">Jogar Novamente</button>
         </div>
     `;
 }

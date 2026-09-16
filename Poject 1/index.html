@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quiz do Chimarrão: Nossa História</title>
+    <meta name="description" content="Descubra o quanto você conhece sobre a história da erva-mate e do chimarrão neste quiz rápido de 5 perguntas.">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,20 +13,20 @@
         <header>
             <h1>🧉 Quiz da Erva-Mate</h1>
             <p>Descubra o quanto você conhece sobre a história do chimarrão!</p>
-            <p>Siga-nos no Instagram: <a href="https://www.instagram.com/chimabelezaearte?igsh=dnpqZzVpbjRpZzh2" target="_blank" style="color: #385e38; font-weight: bold; text-decoration: none;">@chimabelezaearte</a></p>
-            <div class="progresso" id="progresso">Pergunta 1 de 5</div>
+            <p>Siga-nos no Instagram: <a href="https://www.instagram.com/chimabelezaearte?igsh=dnpqZzVpbjRpZzh2" target="_blank" rel="noopener noreferrer" class="link-instagram">@chimabelezaearte</a></p>
+            <div class="progresso" id="progresso" aria-live="polite">Pergunta 1 de 5</div>
         </header>
 
         <main id="conteudo-quiz">
             <h2 id="enunciado-pergunta">Carregando pergunta...</h2>
-            <div id="botoes-alternativas" class="alternativas-grid"></div>
+            <div id="botoes-alternativas" class="alternativas-grid" role="group" aria-labelledby="enunciado-pergunta"></div>
         </main>
 
         <footer>
-            <div id="caixa-feedback" class="feedback escondido">
+            <div id="caixa-feedback" class="feedback escondido" aria-live="polite">
                 <p id="texto-feedback"></p>
                 <p id="texto-curiosidade" class="curiosidade"></p>
-                <button id="btn-proxima" onclick="proximaPergunta()">Avançar ➜</button>
+                <button id="btn-proxima" type="button" onclick="proximaPergunta()">Avançar ➜</button>
             </div>
         </footer>
     </div>
